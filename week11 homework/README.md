@@ -1,4 +1,4 @@
-To test Banking 1.0, utilize the following sample accounts 
+To test Banking 2.0, utilize the following sample accounts now with transaction objects
 
 Available Sample Accounts:
 1. Johan Boudry
